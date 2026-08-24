@@ -142,7 +142,8 @@ The pipeline is intentionally selective and memory-conscious. The IDEAL sensor a
 
 This design also keeps the analysis reproducible: metadata and survey filtering determines the sensor selection, sensor selection determines which raw files are extracted, and the temporal aggregation produces a compact output that can be inspected, joined, or modelled later.
 
-## Further Documentation
+## Documentation
 
-- `TECHNICAL_DOCUMENTATION.md` explains the workflow and design rationale in more detail.
-- `docs/IDEALdata.md` documents the original IDEAL dataset fields and relationships.
+- `Edinburgh DataShare:` [IDEAL Household Energy Dataset](https://datashare.ed.ac.uk/items/15e82917-56ed-4282-99ef-7f211bf87f9d?utm_source=chatgpt.com)
+- [A predictive model for damp risk in
+english housing with explainable AI](https://eprints.leedsbeckett.ac.uk/id/eprint/12036/1/APredictiveModelForDampRiskInEnglishHousingWithExplainableAiPV-AZIZ.pdf).
